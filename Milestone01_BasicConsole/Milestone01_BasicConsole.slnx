@@ -6,5 +6,6 @@
   <Project Path="../Milestone03_Layered/Milestone03_Layered.csproj" />
   <Project Path="../Milestone04_Database/Milestone04_Database.csproj" />
   <Project Path="../Milestone05_WebApi/Milestone05_WebApi.csproj" />
+  <Project Path="../WorkoutTracker_FinalApi/WorkoutTracker_FinalApi.csproj" Id="921ab72d-b34e-4de8-b7ea-89e3821be9c5" />
   <Project Path="Milestone01_BasicConsole/Milestone01_BasicConsole.csproj" />
 </Solution>
